@@ -2,6 +2,12 @@
 
 All notable changes to this package are documented here.
 
+## 0.1.2 (2026-11-11)
+
+### Changed
+
+- Align `package.xml` and `release.yaml` to 0.1.2.
+
 ## 0.1.1 (2026-09-24)
 
 ### Fixed
